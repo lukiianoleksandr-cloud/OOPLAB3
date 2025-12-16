@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="ConsoleApp1/ConsoleApp1.csproj" />
+  <Project Path="ConsoleApp2/ConsoleApp2.csproj" />
+  <Project Path="ConsoleApp3/ConsoleApp3.csproj" Id="c72b6146-3b1b-4c0d-8c27-f251ae30b154" />
+  <Project Path="ConsoleApp4/ConsoleApp4.csproj" Id="39d3657d-5fd8-45b1-92e0-f68e96471230" />
+  <Project Path="ConsoleApp5/ConsoleApp5.csproj" Id="97a063cc-3111-46ef-9bcd-74b8009c262a" />
+</Solution>
